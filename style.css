@@ -22,3 +22,8 @@ body.case-studies-page::before{content:'';position:fixed;inset:0;z-index:-1;poin
 .case-studies-page .case{background:#0b1c2ef5;box-shadow:0 8px 40px #04111f60;}
 .case-studies-page footer{background:#071321b8;}
 @media(max-width:760px){.case-studies-page .page-head{min-height:330px;}body.case-studies-page::before{background-position:65% center;background-image:linear-gradient(90deg,#071321ed,#07132158),url('assets/case-studies-background.png');}}
+
+/* Personal GD monogram */
+.brand.monogram{display:inline-flex;align-items:center;gap:0;color:var(--accent);font-size:34px;line-height:1;font-weight:700;letter-spacing:-.11em;padding:5px 3px 5px 0;font-variant-ligatures:none;}
+.brand.monogram:hover{color:#a2ffec;}
+@media(max-width:760px){.brand.monogram{font-size:29px;}}
