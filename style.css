@@ -13,3 +13,12 @@
 .case-grid .photo{height:auto;aspect-ratio:16/9;}
 .photo.oceanora img{object-fit:contain;filter:none;background:#2d2823;}
 @media(max-width:760px){.page-head{min-height:260px;background-position:60% center;}.page-head::before{background:linear-gradient(90deg,#071321ed,#07132185);}}
+
+/* A continuous wallpaper across the full Case Studies page, not only its banner. */
+body.case-studies-page{position:relative;isolation:isolate;background:#071321;}
+body.case-studies-page::before{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(7,19,33,.57) 0%,rgba(7,19,33,.2) 50%,rgba(7,19,33,.04) 100%),url('assets/case-studies-background.png') right center/cover no-repeat;}
+.case-studies-page .page-head{background:none;min-height:clamp(360px,36vw,490px);}
+.case-studies-page .page-head::before{display:none;}
+.case-studies-page .case{background:#0b1c2ef5;box-shadow:0 8px 40px #04111f60;}
+.case-studies-page footer{background:#071321b8;}
+@media(max-width:760px){.case-studies-page .page-head{min-height:330px;}body.case-studies-page::before{background-position:65% center;background-image:linear-gradient(90deg,#071321ed,#07132158),url('assets/case-studies-background.png');}}
